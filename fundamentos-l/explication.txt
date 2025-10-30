@@ -1,0 +1,64 @@
+1. Javascript
+- Javascript es un lenguaje de programacion, que seria una forma de dar instrucciones al computador.
+- Uno de los lenguajes mas usados a nivel global.
+
+Funcionalidades:
+    En el navegador (Front-End)
+
+    Sirve para hacer las paginas web mas interactivas y vivas
+
+    Ejemplo:
+    -    Mostrar u ocultar un menu.
+    -    Valida si el usuario escribio bien su correo.
+    -    etc...
+
+    En el servidor (back-end)
+    Garcias a Node.js, tambien puedes usar Javascript fuera del navegador.
+
+    Ejemplo:
+    -    Crear aplicaciones web ( Api-Rest )
+    -    Guardar datos en una base de datos.
+    -    Enviar correos automaticos o procesar informacion.
+    -    etc...
+    
+    En automatizacion
+    Sirve para automatizar tareas, como:
+    -    Renombrar muchos archivos de golpe.
+    -    Bajar informacion de internet automaticamente.
+    -    Probar que tu pagina funcione sin hacerlo a mano.
+    
+¿Donde se ejecuta JavaScript?
+JavaScript originalmente solo funcionaba dentro del navegador (Chrome, Firefox, safari).
+Ya que el navegador tiene un "motor" especual (por ejemplo, V8 en Chrome) que lee y ejecuta tu codigo linea por linea.
+
+Ejemplo:
+    -   En tu navegador abre la vista de desarrollador o el inspecionar y ve al apartado de Console o consola
+    -   Dentro de console escribe la siguiente linea de codigo:
+        alert("Hola! Bienvenido a mi página 🖐️")
+
+¿Que es node?
+Node.js es un programa que permite ejecutar javaScript fuera del navegador, directamente dentro de tu computadora.
+
+Antes, Javascript solo podia hacer coas visuales (en paginas web).
+Con Node.js, ahora tambien puede:
+
+-   Crear servidores web (Guardan datos dentro del computador).
+-   leer o escribir archivos en tu computadora.
+-   Conectarse a bases de datos.
+-   Enviar correos automaticos o notificaciones.
+
+Node.js convierte a JavasCript en un lenguaje que puede usarse tanto para el navegador como para el servidor.
+
+Diferencias faciles entre JavaScript y Node.
+
+Comparacion         JavasCript                                  Node
+Que es              El lenguaje de programacion.                Un motor o un entorno que permite ejecutar javasCript
+                                                                de manera local o fuera del navegador.
+
+Donde corre         En el navegador (Chome, Firefox, safari)    En tu computador o servidor.
+
+Que puede hacer     Le da vida a las paginas web o cambia el    Manejar bases de datos, Crear Apis y automatizar tareas.
+                    contenido de una pagina.
+
+Ejemplo             alert("Hola!") -> muestra un menjae en      console.log("Hola desde Node!") -> imprimer en la terminal.
+                    la web.
