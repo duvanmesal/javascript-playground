@@ -1,0 +1,76 @@
+1. Variables y constatnes
+
+palabras clave: var, let y constatnes
+
+Son las 3 formas de crear variables en JavaScript
+
+palabra             ¿Se puede cambiar el valor?            ¿Se puedo volver a declarar?         Alcance
+var                 Si                                     Si                                   Global o funcion
+let                 Si                                     No                                   Bloques {}
+const               No (El valor no se puede cambiar)      No                                   Bloques {}
+
+¿Que significa alcance (scope)?
+Es donde existe la variable.
+
+let vs const (cuando usar cada una)
+
+✔️ usa const por defecto
+- Cuando el valor no va a cambiar.
+cons pi = 3.14;
+const nombre = "Lynn";
+
+✔️ Usa let
+- Cuando si necesitas cambiar el valor.
+let contador = 0;
+contador = contador + 1; 
+
+❌ Evitar var
+Porque causa confucion tanto en codigo como en hosting.
+No se usa hoy en codigo moderno (Ta deprecao)
+
+Reasignacion
+Reasigar = Cambiar el valor de la variable despues de declararla.
+
+let saludo = "Hola";
+saludo = "chiao";
+
+Const no permite Reasignacion
+
+const persona = {nombre: "Lynn"}
+persona = { nombre: "Duvan"} ❌ Erroneo
+
+persona.nombre = "Duvan"; ✔️ Correcto
+
+
+
+Ambito (Scope En español Alcance)
+El scope es donde existe la variable.
+
+1. Global
+let mensaje = "Hola";
+ej:
+    Existe en todo el archivo
+
+2. De funcion
+Solo existe dentro de la funcion.
+ej:
+    funcion pruebas() {
+        let x = 10;
+        console.log(x); ✔️ Funciona imprime 10
+    }
+    console.log(x); ❌ Error, no existe.
+
+3. De bloque
+solo existe dentro de {}
+ej: 
+    if (true) {
+        let edad = 20;
+        const nombre = "Ana";
+        var ciudad = "cartagena"
+        console.log(edad); ✔️ Funciona
+        console.log(nombre); ✔️ Funciona
+        console.log(ciudad); ✔️ Funciona
+    }
+    console.log(edad); ❌ Error, no existe.
+    console.log(nombre); ❌ Error, no existe.
+    console.log(ciudad); ✔️ Funciona, Me la chupa tu bloque ;V

@@ -2,7 +2,7 @@
  *  fundamentos-1-intro.js
  *  Explicacion sencilla sobre que es javascrit y Node.js.
  *  Ejecuta: node fundamentos-1-intro.js
- */
+*/
 
 // ¿Que es javasctip?
 console.log(" === ¿Que es Javascript? ===\n");
